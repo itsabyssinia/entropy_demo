@@ -5,6 +5,14 @@ This demo uses coin tosses to explain the statistical basis of entropy and the s
 
 The gas model uses the same idea. Each particle can be on either side of the original divider. After release, a particles chance of being on the left equals the left fraction of the box, so a 25% starting compartment holds about 5 out of 20 particles on average. Each draw is an independet equilibrium snapshot. The model illustrates the probabilities of different arrangements and leaves out the motion and timing of expansion.
 
+Parameters you can change
+- Number of coins or gas particles — Change the size of the system in each trial.
+- Number of trials — See how the observed results compare with the predicted probabilities as you collect more samples.
+- Gas divider position — Start the gas in 25%, 50%, or 75% of the box. This changes the amount of expansion, the entropy increase, and the expected fraction of particles on the left.
+- Gas probability band — Adjust how wide a range around the expected fraction you want to include when comparing observed and predicted results.
+- Expected counts — Choose whether to display the theoretical counts alongside the simulated results.
+- Random seed — Repeat the same simulated run with the same settings.
+
 Setup
 Save the script as main.py 
 
